@@ -1,0 +1,30 @@
+name: Bug
+description: A formula, export, or screen that does the wrong thing
+labels: ["bug"]
+body:
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      description: Include the formula source when the bug is in rendering or export.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: instead
+    attributes:
+      label: What happened instead
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: Safari 18 on macOS
+    validations:
+      required: true

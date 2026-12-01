@@ -1,0 +1,17 @@
+name: Feature
+description: A change to how a formula is set, exported, or used
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want to do
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this is needed
+      description: Name the writing or export step that is awkward today.
+    validations:
+      required: true

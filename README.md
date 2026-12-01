@@ -100,6 +100,10 @@ design-guidelines.md   Visual system notes (historical + brand pass)
 
 Stack: **Next.js 16**, **React 19**, **TypeScript**, **MathJax**, **pdf-lib**, **gifenc**.
 
+## Contributing
+
+Setup, the lint and build checks, and the type and color rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 I/C Research.
