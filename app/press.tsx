@@ -94,6 +94,8 @@ export function Press() {
   const formatMeta = exportFormats.find((item) => item.id === format) ?? exportFormats[0];
 
   useEffect(() => {
+    // localStorage is read after mount so the server render stays an empty list.
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate the saved proofs
     setRecent(readRecent());
   }, []);
 

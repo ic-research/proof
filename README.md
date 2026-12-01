@@ -20,7 +20,7 @@ The UI follows the I/C Research brand (ink, cream, paper, amber accent). A recor
 - **Node.js** 20 or later (LTS recommended).
 - **npm** 10+ (ships with current Node installers).
 
-MathJax runs in the browser for preview; server rendering uses the same stack via `/api/render` where needed (see `lib/mathjax-server.ts`).
+Preview and export both render through `POST /api/render` (`lib/mathjax-server.ts`). The browser only displays and rasterizes the SVG that route returns.
 
 ## Setup
 
@@ -95,12 +95,11 @@ Downloaded files use the prefix `ic-proof-<slug>.<ext>`.
 ```
 app/           Next.js App Router: layout, page, press UI, /api/render
 lib/           MathJax client/server helpers, figure composition, export, snippets
-public/        Static assets
 design-guidelines.md   Visual system notes (historical + brand pass)
 ```
 
 Stack: **Next.js 16**, **React 19**, **TypeScript**, **MathJax**, **pdf-lib**, **gifenc**.
 
-## License and use
+## License
 
-The package is marked `"private": true` in `package.json`. If you deploy or fork it, align naming and attribution with the I/C Research brand kit in the [ops](https://github.com/ic-research/ops) repository (`brand/`).
+Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 I/C Research.
