@@ -107,3 +107,5 @@ Setup, the lint and build checks, and the type and color rules are in [CONTRIBUT
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 I/C Research.
+
+Third-party notices are in [NOTICE](NOTICE).

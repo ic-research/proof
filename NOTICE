@@ -1,0 +1,26 @@
+I/C Proof
+Copyright 2026 I/C Research
+
+This product includes MathJax 4.1.3, developed by the MathJax Consortium
+(https://www.mathjax.org/) and licensed under the Apache License, Version 2.0.
+https://github.com/mathjax/MathJax
+
+This product includes the MathJax NewCM font (@mathjax/mathjax-newcm-font 4.1.3),
+licensed under the Apache License, Version 2.0.
+https://github.com/mathjax/MathJax-fonts
+The outlines are based on New Computer Modern by Antonis Tsolomitis, licensed
+under the GUST Font License.
+
+This product includes pdf-lib 1.17.1.
+Copyright (c) 2019 Andrew Dillon
+Licensed under the MIT License.
+https://github.com/Hopding/pdf-lib
+
+This product includes gifenc 1.0.3.
+Copyright (c) 2017 Matt DesLauriers
+Licensed under the MIT License.
+https://github.com/mattdesl/gifenc
+
+Sora, Manrope, and Martian Mono are used under the SIL Open Font License,
+Version 1.1. They are loaded from Google Fonts and are not included in this
+repository.
